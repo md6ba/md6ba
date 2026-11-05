@@ -1,10 +1,10 @@
 <div align="center">
 
-# `md6ba`
+# `Mohammad Baba`
 
 ### Developer · Researcher · Analyst
 
-> I write code, collect data, and analyze economic, cultural, and historical currents.
+> Python, security, and automation — local-first tools, reproducible pipelines, and open-source knowledge bases.
 
 </div>
 
@@ -17,48 +17,46 @@ $ whoami
 md6ba
 
 $ focus
-- Economic analysis   (data, trends, indicators)
-- Cultural analysis   (cultural phenomena)
-- Historical analysis (linking past and present)
+- Security auditing   (secrets, static analysis, taint tracking, OWASP/CWE)
+- Automation          (agent tooling, plugins, local pipelines)
+- Data analysis       (collection, transformation, reporting)
+- Visualization       (interactive HTML dashboards and graph decks)
 
 $ stack
-Python · C++ · SQL · Flask · Data Visualization · Data Security
+Python · JavaScript · HTML/CSS · Flask · SQL · Shell · Git · Linux
 ```
 
 ## 🛠️ Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Plotly-239120?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=white" />
-  <img src="https://img.shields.io/badge/Automation-0A9396?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Security_Audit-239120?style=for-the-badge&logo=owasp&logoColor=white" />
 </p>
-
-## 📊 Analysis Domains
-
-| Domain | Focus |
-|--------|-------|
-| 📈 **Economic** | Data collection, trend analysis, indicators, macro/micro studies |
-| 🎭 **Cultural** | Phenomena, movements, media, societal patterns |
-| 🏛️ **Historical** | Period studies, cause-effect chains, linking past to present |
-| 🔍 **Methodology** | Automated data gathering, reproducible pipelines, open-source tooling |
 
 ## 🚀 Projects
 
 ### Public Repositories
 
-- [hermes-bale-plugin](https://github.com/md6ba/hermes-bale-plugin) — Standalone Bale (Iranian messenger) gateway platform plugin for Hermes Agent
-- [sec_standards](https://github.com/md6ba/sec_standards) — Security Standards Knowledge Base — NIST, IETF, OWASP, CISA, ETSI, MITRE
-- [hermes-dashboard-plugin](https://github.com/md6ba/hermes-dashboard-plugin) — Local web control panel for Hermes Agent (chat, sessions, tools)
+| Repository | What it does |
+|------------|--------------|
+| [developer-security-auditor](https://github.com/md6ba/developer-security-auditor) | Multi-module, read-only security audit skill — secret exposure, static analysis, taint tracking, crypto/Web3, git history, batch scanning |
+| [sec_standards](https://github.com/md6ba/sec_standards) | Security standards knowledge base — NIST, IETF, OWASP, CISA, ETSI, MITRE |
+| [hermes-bale-plugin](https://github.com/md6ba/hermes-bale-plugin) | Standalone Bale (Iranian messenger) gateway plugin for Hermes Agent |
+| [everything-hermes-agent](https://github.com/md6ba/everything-hermes-agent) | Claude Code toolkit — agents, commands, skills, rules, and hooks |
+| [graph-deck-skill](https://github.com/md6ba/graph-deck-skill) | Interactive HTML graph decks with rotation, centering, column layout, and bilingual support |
+| [parsian-report](https://github.com/md6ba/parsian-report) | Parsian accounting report generator |
+| [hermes-dashboard-plugin](https://github.com/md6ba/hermes-dashboard-plugin) | Local web control panel for Hermes Agent (chat, sessions, tools) |
+| [PDashboard](https://github.com/md6ba/PDashboard) | Personal dashboard |
 
-### Other Projects
+### Private Projects
 
 Several additional projects are maintained as private repositories, including:
 
