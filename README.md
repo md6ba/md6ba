@@ -50,7 +50,7 @@ Python · JavaScript · HTML/CSS · Flask · SQL · Shell · Git · Linux
 | [developer-security-auditor](https://github.com/md6ba/developer-security-auditor) | Multi-module, read-only security audit skill — secret exposure, static analysis, taint tracking, crypto/Web3, git history, batch scanning |
 | [sec_standards](https://github.com/md6ba/sec_standards) | Security standards knowledge base — NIST, IETF, OWASP, CISA, ETSI, MITRE |
 | [hermes-bale-plugin](https://github.com/md6ba/hermes-bale-plugin) | Standalone Bale (Iranian messenger) gateway plugin for Hermes Agent |
-| [everything-hermes-agent](https://github.com/md6ba/everything-hermes-agent) | Claude Code toolkit — agents, commands, skills, rules, and hooks |
+| [everything-hermes-agent](https://github.com/md6ba/everything-hermes-agent) | Hermes Agent rewrite of the Claude Code toolkit — agents, commands, skills, rules, hooks, MCP configs |
 | [graph-deck-skill](https://github.com/md6ba/graph-deck-skill) | Interactive HTML graph decks with rotation, centering, column layout, and bilingual support |
 | [parsian-report](https://github.com/md6ba/parsian-report) | Parsian accounting report generator |
 | [hermes-dashboard-plugin](https://github.com/md6ba/hermes-dashboard-plugin) | Local web control panel for Hermes Agent (chat, sessions, tools) |
