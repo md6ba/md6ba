@@ -74,7 +74,7 @@ Several additional projects are maintained as private repositories, including:
 ## 🔗 Connect
 
 - [Telegram](https://t.me/md_ba)
-- [LinkedIn](https://www.linkedin.com/in/mohammad-baba-9061407b)
+- [LinkedIn](https://www.linkedin.com/in/mohammadbaba)
 
 ---
 
