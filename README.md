@@ -60,7 +60,7 @@ Python · JavaScript · HTML/CSS · Flask · SQL · Shell · Git · Linux
 
 Several additional projects are maintained as private repositories, including:
 
-- **QFort** — A private-network security architecture designed for the quantum era (V2.1)
+- **QFort** — A private-network security architecture designed for the quantum era (v2.4.0)
 - **NexProof** — Blockchain-based proof and verification system
 - **Strategic Cockpit** — Economic intelligence dashboard (V3.5)
 - **Intel Dashboard** — Automated data collection and analysis pipeline
