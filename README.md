@@ -14,7 +14,7 @@
 
 ```text
 $ whoami
-md6ba
+MDBA
 
 $ focus
 - Security auditing   (secrets, static analysis, taint tracking, OWASP/CWE)
