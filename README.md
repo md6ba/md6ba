@@ -32,7 +32,7 @@ Post-quantum cryptography · Secure transport · Security engineering · Python 
 
 ## Technology
 
-Python · JavaScript · HTML/CSS · Flask · SQL · Shell · Git · Linux
+Python · JavaScript · Flask · SQL · Shell · Git · Linux
 
 ## Connect
 
